@@ -1,0 +1,5 @@
+{
+  "name": "MovieBox Web Player",
+  "description": "A web-based player for MovieBox share links with mobile spoofing and CORS proxying.",
+  "requestFramePermissions": []
+}
